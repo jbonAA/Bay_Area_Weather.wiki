@@ -4,5 +4,5 @@ A visualization that uses live traffic data from the Bay Area freeways that chan
 
 
 * [MVP list](https://github.com/jbonAA/Bay_Area_Traffic/wiki/MVP-List)
-* [Technologies]()
+* [Technologies](https://github.com/jbonAA/Bay_Area_Traffic/wiki/Technologies)
 * [Implementation Timeline]()
